@@ -7,7 +7,9 @@ A native iOS app (iOS 16+) where you and your partner share one list of things t
 - Email + password accounts (Firebase free plan)
 - Create a couple space or join with a 6-character invite code
 - Add / edit items (title required; address, price, and a date or date range optional)
+- **Google Maps integration** to search for locations, select places, and attach addresses to activities
 - Mark done → **Memories**, or delete without completing
+- Share photos that sync and display across both devices
 - Home-screen widgets (small / medium / large) if your Mac/Xcode will sign them; the in-app list works either way
 - Widget background photo is **per device**
 
@@ -47,7 +49,7 @@ The placeholder plist will not talk to a real project until you replace it.
 1. Each of you creates an account in the app (name, email, password).
 2. One person taps **Create couple space** and copies the invite code.
 3. The other joins with that code.
-4. Add movies, dinners, trips — extra fields are optional.
+4. Add movies, dinners, trips, and use Google Maps to find and attach locations to your plans.
 
 ## Layout
 
